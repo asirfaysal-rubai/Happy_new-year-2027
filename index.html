@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>২০২৭ — তোমার জন্য একটি চিঠি</title>
+<meta name="theme-color" content="#2a0510">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<button id="music" class="music" aria-pressed="false" title="মিউজিক চালু/বন্ধ">♪ সুর</button>
+
+<header class="hero">
+  <p class="small">নতুন বছরের আগে, শুধু তোমার জন্য</p>
+  <h1 id="title">২০২৭</h1>
+  <p class="lead" id="typed" aria-live="polite"></p>
+  <div class="count" id="count" role="timer" aria-label="নতুন বছরের কাউন্টডাউন">
+    <div><b id="d">00</b><span>দিন</span></div>
+    <div><b id="h">00</b><span>ঘণ্টা</span></div>
+    <div><b id="m">00</b><span>মিনিট</span></div>
+    <div><b id="s">00</b><span>সেকেন্ড</span></div>
+  </div>
+  <p class="scroll">নিচে নামো ↓</p>
+</header>
+
+<main>
+  <section class="sec">
+    <h2>একটি ছোট্ট চিঠি</h2>
+    <button class="envelope" id="env" aria-expanded="false">
+      <span class="flap"></span><span class="seal">❤</span>
+      <span class="hint">খুলতে ছুঁয়ে দাও</span>
+    </button>
+    <div class="letter" id="letter" hidden></div>
+  </section>
+
+  <section class="sec">
+    <h2>যে কারণগুলো আমি লুকাতে পারি না</h2>
+    <p class="sub">কার্ডে ছুঁয়ে দেখো</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="sec">
+    <h2>২০২৭-এর জন্য আমার ইচ্ছেগুলো</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <section class="sec">
+    <h2>একটা ছোট্ট চমক</h2>
+    <p class="sub">নিচের বোতামে চাপ দাও</p>
+    <button class="btn" id="surprise">চমকটা দেখো ✨</button>
+    <p class="surprise" id="sMsg" hidden></p>
+  </section>
+
+  <section class="sec">
+    <h2>তোমার জন্য একটা শুভকামনা</h2>
+    <p class="sub">প্রতিবার ছুঁলে নতুন একটি</p>
+    <button class="btn ghost" id="wishBtn">নতুন কামনা 💌</button>
+    <p class="wish" id="wish">…</p>
+  </section>
+</main>
+
+<footer>
+  <p id="foot"></p>
+  <small>কোনো চাপ নেই — শুধু একটু ভালোলাগা ❤</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

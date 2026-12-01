@@ -2,7 +2,10 @@
 const CONFIG={
   newYear:"2027-01-01T00:00:00+06:00", // বাংলাদেশ সময়
   typed:["নতুন বছর আসছে…","আর আমার ভাবনায় তুমি আছো।"],
-  letter:`প্রিয় তুমি,
+  letter:specially made for you. 
+  I'm not a developer. Someone was saying, a little wish  can make big grateful moment of life.
+  So, I shall try my best.
+  `প্রিয় তুমি,
 
 নতুন বছরের আগে একটা কথা বলতে চাই। কোনো বড় ঘোষণা নয়, কোনো চাপও নয়।
 
